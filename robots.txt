@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://c10h.github.io/My_academic_homepage/sitemap.xml
