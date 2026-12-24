@@ -1,11 +1,8 @@
 cv:
   name: Hongjin Zhu
-  label: PhD Student, Visual Pathology
+  headline: PhD Student, Visual Pathology
   email: w26a067d@mail.cc.niigata-u.ac.jp
   location: Niigata, Japan
-  image: ""
-  summary: PhD student at the Graduate School of Medical and Dental Sciences, Niigata University, and cooperative graduate student at the Tokyo Metropolitan Institute of Medical Science. Research focuses on visual pathology, including retinal physiology, neurodegeneration, retinal glial cells, neuroinflammation, and the mechanisms of retinal injury and repair.
-
   social_networks:
     - network: GitHub
       username: C10H
@@ -13,30 +10,30 @@ cv:
       username: オウ錦-朱-5240a1246
 
   sections:
+    summary:
+      - PhD student at the Graduate School of Medical and Dental Sciences, Niigata University, and cooperative graduate student at the Tokyo Metropolitan Institute of Medical Science. Research focuses on visual pathology, including retinal physiology, neurodegeneration, retinal glial cells, neuroinflammation, and the mechanisms of retinal injury and repair.
+
     Education:
       - institution: Niigata University
+        area: Medical and Dental Sciences (Visual Pathology)
+        degree: PhD Student
         location: Niigata, Japan
-        url: https://www.niigata-u.ac.jp/en/
-        area: Graduate School of Medical and Dental Sciences (Visual Pathology)
-        studyType: PhD Student
         start_date: 2026
         end_date: present
         highlights:
           - Cooperative graduate student at the Tokyo Metropolitan Institute of Medical Science.
 
       - institution: ShanghaiTech University
-        location: Shanghai, China
-        url: https://www.shanghaitech.edu.cn/eng/
         area: Biology
-        studyType: Master of Science
+        degree: Master of Science
+        location: Shanghai, China
         start_date: 2022-09
         end_date: 2025-06
 
       - institution: East China University of Science and Technology
-        location: Shanghai, China
-        url: https://www.ecust.edu.cn/en/
         area: Pharmaceutical Engineering
-        studyType: Bachelor of Engineering
+        degree: Bachelor of Engineering
+        location: Shanghai, China
         start_date: 2018-09
         end_date: 2022-06
 
@@ -50,5 +47,5 @@ cv:
           - Research on visual pathology, retinal physiology, neurodegeneration, retinal glial cells, neuroinflammation, and retinal injury and repair.
 
     Interests:
-      - name: Visual Pathology
-        keywords: "Retinal physiology, neurodegeneration, retinal glial cells, neuroinflammation, retinal injury and repair"
+      - label: Research interests
+        details: Retinal physiology, neurodegeneration, retinal glial cells, neuroinflammation, retinal injury and repair
