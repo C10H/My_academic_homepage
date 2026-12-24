@@ -37,11 +37,6 @@ cv:
         start_date: 2018-09
         end_date: 2022-06
 
-    Interests:
-      - name: Visual Pathology
-        keywords:
-          - Retinal physiology
-          - Neurodegeneration
-          - Retinal glial cells
-          - Neuroinflammation
-          - Retinal injury and repair
+    Research Interests:
+      - label: Visual Pathology
+        details: Retinal physiology, neurodegeneration, retinal glial cells, neuroinflammation, and the mechanisms of retinal injury and repair
