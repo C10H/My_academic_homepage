@@ -10,8 +10,8 @@ cv:
       username: オウ錦-朱-5240a1246
 
   sections:
-    summary:
-      - PhD student at the Graduate School of Medical and Dental Sciences, Niigata University, and cooperative graduate student at the Tokyo Metropolitan Institute of Medical Science. Research focuses on visual pathology, including retinal physiology, neurodegeneration, retinal glial cells, neuroinflammation, and the mechanisms of retinal injury and repair.
+    Summary:
+      - bullet: PhD student at the Graduate School of Medical and Dental Sciences, Niigata University, and cooperative graduate student at the Tokyo Metropolitan Institute of Medical Science. Research focuses on visual pathology, including retinal physiology, neurodegeneration, retinal glial cells, neuroinflammation, and the mechanisms of retinal injury and repair.
 
     Education:
       - institution: Niigata University
@@ -21,7 +21,7 @@ cv:
         start_date: 2026
         end_date: present
         highlights:
-          - Cooperative graduate student at the Tokyo Metropolitan Institute of Medical Science.
+          - Cooperative graduate student at the Tokyo Metropolitan Institute of Medical Science, working on visual pathology, retinal physiology, neurodegeneration, retinal glial cells, neuroinflammation, and retinal injury and repair.
 
       - institution: ShanghaiTech University
         area: Biology
@@ -37,15 +37,11 @@ cv:
         start_date: 2018-09
         end_date: 2022-06
 
-    Experience:
-      - company: Tokyo Metropolitan Institute of Medical Science
-        position: Cooperative Graduate Student
-        location: Tokyo, Japan
-        start_date: 2026
-        end_date: present
-        highlights:
-          - Research on visual pathology, retinal physiology, neurodegeneration, retinal glial cells, neuroinflammation, and retinal injury and repair.
-
     Interests:
-      - label: Research interests
-        details: Retinal physiology, neurodegeneration, retinal glial cells, neuroinflammation, retinal injury and repair
+      - name: Visual Pathology
+        keywords:
+          - Retinal physiology
+          - Neurodegeneration
+          - Retinal glial cells
+          - Neuroinflammation
+          - Retinal injury and repair
